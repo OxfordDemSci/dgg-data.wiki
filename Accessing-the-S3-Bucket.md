@@ -24,7 +24,7 @@ file_key = 'data/models2.json'
 client.get_object(Bucket='www.digitalgendergaps.org', Key=file_key)
 ```
 # URL
-The collections can be accessed via the public URLs using a browser or CLI. This approach requires knowledge of the [storage scheme](S3 Storage Scheme.md), or using one of the stored index files.
+The collections can be accessed via the public URLs using a browser or CLI. This approach requires knowledge of the [storage scheme](S3-Storage-Scheme.md), or using one of the stored index files.
 Links take the form:
 https://s3.eu-west-3.amazonaws.com/www.digitalgendergaps.org/data/models2.json
 This is the model index for daily results using the second model version.
